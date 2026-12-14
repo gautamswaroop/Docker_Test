@@ -2,7 +2,7 @@ FROM eclipse-temurin:17-jre
 
 WORKDIR /app
 
-COPY target/demo-app.jar app.jar
+COPY target/Demo-App-0.0.1-SNAPSHOT.jar app.jar
 
 EXPOSE 8080
 
